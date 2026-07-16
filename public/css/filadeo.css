@@ -1,0 +1,1418 @@
+/* ======================================================
+   FILADEO CORPORATE
+   Theme V3 - version nettoyée et responsive
+====================================================== */
+
+:root {
+    --primary: #00897B;
+    --primary-dark: #0B6B63;
+    --primary-light: #EAF7F5;
+    --accent: #76A336;
+    --accent-dark: #5F8B2C;
+    --whatsapp: #25D366;
+    --white: #ffffff;
+    --background: #FAFAFA;
+    --surface-soft: #F8FAFC;
+    --text: #2F3E46;
+    --gray: #6C757D;
+    --border: #ECECEC;
+    --shadow: 0 8px 25px rgba(0, 0, 0, .06);
+    --shadow-lg: 0 15px 35px rgba(0, 0, 0, .08);
+    --radius: 18px;
+    --transition: .35s;
+}
+
+/* ======================================================
+   BASE
+====================================================== */
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    margin: 0;
+    overflow-x: hidden;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.8;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--text);
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+a:hover {
+    color: var(--primary);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    max-width: 1240px;
+}
+
+.section {
+    padding: 90px 0;
+}
+
+.section-title {
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.section-title h2 {
+    margin-bottom: 15px;
+    font-size: 38px;
+}
+
+.section-title p {
+    max-width: 700px;
+    margin: auto;
+    color: var(--gray);
+}
+
+/* ======================================================
+   BOUTONS
+====================================================== */
+
+.btn {
+    border-radius: 40px;
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-primary {
+    border-color: var(--primary) !important;
+    background: var(--primary) !important;
+    color: var(--white) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    border-color: var(--primary-dark) !important;
+    background: var(--primary-dark) !important;
+    color: var(--white) !important;
+}
+
+.btn-outline-primary {
+    border: 2px solid var(--primary) !important;
+    background: var(--white) !important;
+    color: var(--primary) !important;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-primary:focus {
+    background: var(--primary) !important;
+    color: var(--white) !important;
+}
+
+.btn-light {
+    border: 2px solid var(--white) !important;
+    background: var(--white) !important;
+    color: var(--primary) !important;
+}
+
+.btn-light:hover {
+    background: #f5f5f5 !important;
+    color: var(--primary-dark) !important;
+}
+
+.btn-success,
+.btn-whatsapp {
+    border: none !important;
+    background: var(--whatsapp) !important;
+    color: var(--white) !important;
+}
+
+.btn-success:hover,
+.btn-whatsapp:hover {
+    background: #18B956 !important;
+    color: var(--white) !important;
+}
+
+/* ======================================================
+   CARTES
+====================================================== */
+
+.card {
+    overflow: hidden;
+    border: none;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card-body {
+    padding: 30px;
+}
+
+.card h5 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--gray);
+}
+
+/* ======================================================
+   HEADER / NAVIGATION
+====================================================== */
+
+.header {
+    z-index: 997;
+    background: rgba(255, 255, 255, .97) !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .06);
+    backdrop-filter: blur(12px);
+}
+
+.topbar {
+    min-height: 36px;
+    height: 36px;
+    padding: 0;
+    background: var(--accent-dark) !important;
+    color: var(--white);
+    font-size: 14px;
+}
+
+.topbar a,
+.topbar span {
+    color: var(--white);
+}
+
+.branding {
+    min-height: 72px !important;
+    height: 72px !important;
+    padding: 0 !important;
+    background: var(--white) !important;
+}
+
+.branding .container {
+    height: 72px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.filadeo-logo {
+    width: auto;
+    height: 45px !important;
+    object-fit: contain;
+    transition: .3s;
+}
+
+.filadeo-logo:hover {
+    transform: scale(1.04);
+}
+
+.logo .sitename {
+    color: var(--primary-dark);
+    font-weight: 800;
+}
+
+.navmenu > ul {
+    align-items: center;
+    gap: 8px;
+}
+
+.navmenu a {
+    position: relative;
+    padding-top: 18px !important;
+    padding-bottom: 18px !important;
+    color: var(--text) !important;
+    font-weight: 600;
+}
+
+.navmenu a::after {
+    content: "";
+    position: absolute;
+    bottom: 6px;
+    left: 12px;
+    width: 0;
+    height: 2px;
+    background: var(--accent);
+    transition: .3s;
+}
+
+.navmenu a:hover,
+.navmenu a.active {
+    color: var(--accent) !important;
+}
+
+.navmenu a:hover::after,
+.navmenu a.active::after {
+    width: calc(100% - 24px);
+}
+
+.nav-cta {
+    margin-left: 10px;
+    padding: 10px 22px !important;
+    border-radius: 40px;
+    background: var(--accent) !important;
+    color: var(--white) !important;
+}
+
+.nav-cta::after {
+    display: none !important;
+}
+
+.nav-cta:hover {
+    background: var(--accent-dark) !important;
+    color: var(--white) !important;
+}
+
+.language-switch {
+    display: flex;
+    gap: 4px;
+    margin-left: 12px;
+}
+
+.language-switch a {
+    padding: 8px 6px !important;
+    color: var(--accent-dark) !important;
+    font-size: 13px !important;
+}
+
+.language-switch a::after {
+    display: none !important;
+}
+
+.language-switch a.active-lang {
+    border-radius: 20px;
+    background: var(--primary-light);
+}
+
+/* ======================================================
+   HERO
+====================================================== */
+
+.filadeo-hero {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    isolation: isolate;
+    color: var(--white);
+}
+
+.filadeo-hero::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+    background:
+        linear-gradient(rgba(0, 0, 0, .50), rgba(0, 0, 0, .45)),
+        url('/img/hero-accompagnementjuridique.png');
+    background-position: center;
+    background-size: cover;
+    animation: heroZoom 18s ease-in-out infinite alternate;
+}
+
+.filadeo-hero h1 {
+    max-width: 850px;
+    margin-bottom: 24px;
+    color: var(--white);
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.15;
+    text-shadow: 0 6px 20px rgba(0, 0, 0, .45);
+}
+
+.filadeo-hero p {
+    max-width: 720px;
+    margin-bottom: 28px;
+    color: #F5F5F5;
+    font-size: 21px;
+    line-height: 1.8;
+}
+
+.filadeo-flags {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 30px;
+    padding: 7px 10px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .14);
+    backdrop-filter: blur(6px);
+}
+
+.filadeo-flags img {
+    width: 58px;
+    height: 40px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .35);
+    transition: .3s;
+}
+
+.filadeo-flags img:hover {
+    transform: translateY(-3px) scale(1.05);
+}
+
+.filadeo-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 34px;
+}
+
+.filadeo-hero-tags span {
+    padding: 9px 16px;
+    border: 1px solid rgba(255, 255, 255, .30);
+    border-radius: 40px;
+    background: rgba(255, 255, 255, .16);
+    color: var(--white);
+    font-size: 14px;
+}
+
+.filadeo-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.filadeo-hero-buttons .btn {
+    padding: 16px 34px;
+    border-radius: 50px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.filadeo-hero .btn-primary {
+    border-color: var(--accent) !important;
+    background: var(--accent) !important;
+}
+
+.filadeo-hero .btn-primary:hover {
+    border-color: var(--accent-dark) !important;
+    background: var(--accent-dark) !important;
+}
+
+.filadeo-hero .btn-outline-light {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.filadeo-hero .btn-outline-light:hover {
+    background: var(--white);
+    color: var(--accent-dark);
+}
+
+@keyframes heroZoom {
+    from {
+        transform: scale(1);
+    }
+
+    to {
+        transform: scale(1.10);
+    }
+}
+
+/* ======================================================
+   ACCUEIL
+====================================================== */
+
+.about-filadeo {
+    background: var(--white);
+}
+
+.about-filadeo h2 {
+    margin-bottom: 22px;
+    font-size: 42px;
+    line-height: 1.25;
+}
+
+.about-filadeo p {
+    color: var(--gray);
+    font-size: 17px;
+}
+
+.about-card {
+    padding: 35px;
+    border-radius: 24px;
+    background: #EEF6E5;
+}
+
+.about-item {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 18px;
+    padding: 22px;
+    border-radius: 18px;
+    background: var(--white);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .05);
+}
+
+.about-item:last-child {
+    margin-bottom: 0;
+}
+
+.about-item i {
+    color: var(--accent);
+    font-size: 32px;
+}
+
+.about-item h5 {
+    margin-bottom: 6px;
+}
+
+.about-item p {
+    margin-bottom: 0;
+    font-size: 15px;
+}
+
+.why-filadeo {
+    background: var(--surface-soft);
+}
+
+.why-card,
+.expertise-card,
+.testimonial-card {
+    height: 100%;
+    border-radius: 24px;
+    background: var(--white);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .06);
+    transition: .35s;
+}
+
+.why-card {
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.why-card:hover,
+.expertise-card:hover,
+.testimonial-card:hover {
+    transform: translateY(-8px);
+}
+
+.why-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: #EEF6E5;
+}
+
+.why-icon i {
+    color: var(--accent);
+    font-size: 38px;
+}
+
+.why-card h4 {
+    margin-bottom: 18px;
+}
+
+.why-card p {
+    margin-bottom: 0;
+    color: var(--gray);
+}
+
+.expertise-card {
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+.expertise-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    background: #EEF6E5;
+}
+
+.expertise-icon i {
+    color: var(--accent);
+    font-size: 36px;
+}
+
+.expertise-card h3 {
+    margin-bottom: 18px;
+    font-size: 24px;
+}
+
+.expertise-card p {
+    flex: 1;
+    color: var(--gray);
+}
+
+.expertise-card a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.testimonials-filadeo {
+    background: var(--white);
+}
+
+.testimonial-card {
+    position: relative;
+    padding: 35px 25px;
+    text-align: center;
+}
+
+.quote-icon {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    color: var(--accent);
+    font-size: 42px;
+    opacity: .35;
+}
+
+.testimonial-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 95px;
+    height: 95px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #EEF6E5;
+    color: var(--accent);
+    font-size: 38px;
+    font-weight: 800;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+.testimonial-card h4 {
+    margin-bottom: 5px;
+    font-size: 22px;
+}
+
+.testimonial-role {
+    margin-bottom: 12px;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+.stars {
+    margin-bottom: 18px;
+    color: #F5B301;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.testimonial-message {
+    margin-bottom: 0;
+    color: #495057;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+/* ======================================================
+   OFFRES / DÉTAIL / CONTACT
+====================================================== */
+
+.offer-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 28px;
+    border-radius: var(--radius);
+    background: var(--white);
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.offer-card:hover {
+    transform: translateY(-6px);
+}
+
+.offer-badge {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 6px 14px;
+    border-radius: 30px;
+    background: var(--primary-light);
+    color: var(--primary-dark);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.price-text {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.service-box {
+    padding: 28px;
+    border-radius: 22px;
+    background: var(--white);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .06);
+}
+
+.service-box h4 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    color: var(--accent);
+}
+
+.scroll-content {
+    max-height: 260px;
+    overflow-y: auto;
+    padding-right: 10px;
+    line-height: 1.8;
+}
+
+.scroll-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.scroll-content::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: var(--accent);
+}
+
+.scroll-content ul {
+    margin-bottom: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.scroll-content li {
+    position: relative;
+    margin-bottom: 14px;
+    padding-left: 32px;
+    color: #495057;
+    font-weight: 500;
+}
+
+.scroll-content li::before {
+    content: "✓";
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--accent);
+    color: var(--white);
+    font-size: 13px;
+}
+
+.contact-card {
+    padding: 35px;
+    border-radius: 24px;
+    background: var(--white);
+    box-shadow: var(--shadow-lg);
+    text-align: center;
+}
+
+.contact-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    background: #EEF6E5;
+}
+
+.contact-avatar i {
+    color: var(--accent);
+    font-size: 40px;
+}
+
+.contact-card h4 {
+    margin-bottom: 18px;
+}
+
+.contact-card p {
+    margin-bottom: 25px;
+    color: var(--gray);
+}
+
+.contact-info {
+    text-align: left;
+}
+
+.contact-info div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.contact-info i {
+    color: var(--accent);
+    font-size: 18px;
+}
+
+.contact-card .btn {
+    padding: 14px;
+}
+
+/* ======================================================
+   FORMULAIRES / ACCORDÉONS
+====================================================== */
+
+.form-control,
+.form-select {
+    padding: 13px 16px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 .2rem rgba(0, 137, 123, .15);
+}
+
+.accordion-item {
+    overflow: hidden;
+    margin-bottom: 14px;
+    border: none;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+.accordion-button {
+    color: var(--text);
+    font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+    background: var(--primary-light);
+    color: var(--primary-dark);
+}
+
+/* ======================================================
+   FOOTER
+====================================================== */
+
+.footer {
+    background: var(--primary-dark) !important;
+    color: var(--white);
+}
+
+.footer h4,
+.footer .sitename {
+    color: var(--white);
+}
+
+.footer p,
+.footer a,
+.footer li {
+    color: rgba(255, 255, 255, .88);
+}
+
+.footer a:hover {
+    color: var(--white);
+    text-decoration: underline;
+}
+
+.footer .social-links a {
+    border: 1px solid rgba(255, 255, 255, .4);
+    color: var(--white);
+}
+
+
+/* ======================================================
+   MENU MOBILE — CORRECTION COMPLÈTE
+====================================================== */
+
+@media (max-width: 1199px) {
+
+    .topbar {
+        display: none !important;
+    }
+
+    .header {
+        overflow: visible !important;
+    }
+
+    .branding,
+    .branding .container {
+        min-height: 68px !important;
+        height: 68px !important;
+    }
+
+    .filadeo-logo {
+        height: 45px !important;
+    }
+
+    /* Bouton des trois traits */
+    .mobile-nav-toggle {
+        position: relative !important;
+        z-index: 10002 !important;
+        display: block !important;
+        color: #5F8B2C !important;
+        font-size: 34px !important;
+        cursor: pointer !important;
+    }
+
+    /* Menu fermé */
+    .navmenu > ul {
+        display: none !important;
+    }
+
+    body.mobile-nav-active {
+        overflow: hidden !important;
+    }
+
+    /*
+     * Lorsque le menu est ouvert, le header doit occuper
+     * tout l'écran. Cela empêche le menu d'être coupé.
+     */
+    body.mobile-nav-active .header {
+        position: fixed !important;
+        z-index: 9998 !important;
+        inset: 0 !important;
+        width: 100% !important;
+        height: 100dvh !important;
+        overflow: visible !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        backdrop-filter: none !important;
+    }
+
+    body.mobile-nav-active .branding {
+        position: static !important;
+        width: 100% !important;
+        height: 68px !important;
+        background: transparent !important;
+    }
+
+    /* Fond sombre */
+    body.mobile-nav-active::before {
+        content: "";
+        position: fixed;
+        z-index: 9997;
+        inset: 0;
+        width: 100%;
+        height: 100dvh;
+        background: rgba(20, 30, 30, 0.82);
+    }
+
+    /* Conteneur général du menu */
+    body.mobile-nav-active .navmenu {
+        position: fixed !important;
+        z-index: 10000 !important;
+        inset: 0 !important;
+        display: block !important;
+        width: 100% !important;
+        height: 100dvh !important;
+        margin: 0 !important;
+        padding: 90px 18px 25px !important;
+        overflow-y: auto !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        background: transparent !important;
+        transform: none !important;
+    }
+
+    /* Carte blanche contenant les liens */
+    body.mobile-nav-active .navmenu > ul {
+        position: relative !important;
+        z-index: 10001 !important;
+        inset: auto !important;
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        transform: none !important;
+
+        width: 100% !important;
+        max-width: 430px !important;
+        max-height: calc(100dvh - 120px) !important;
+
+        margin: 0 auto !important;
+        padding: 18px !important;
+
+        overflow-y: auto !important;
+        list-style: none !important;
+
+        border-radius: 20px !important;
+        background: #ffffff !important;
+        box-shadow: 0 20px 55px rgba(0, 0, 0, 0.30) !important;
+    }
+
+    body.mobile-nav-active .navmenu > ul > li {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    body.mobile-nav-active .navmenu > ul > li > a {
+        position: relative !important;
+        display: block !important;
+        width: 100% !important;
+
+        padding: 13px 15px !important;
+
+        border-bottom: 1px solid #eeeeee !important;
+        background: transparent !important;
+        color: #2F3E46 !important;
+
+        font-size: 16px !important;
+        font-weight: 600 !important;
+        text-align: left !important;
+
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    body.mobile-nav-active .navmenu > ul > li > a::after {
+        display: none !important;
+    }
+
+    body.mobile-nav-active .navmenu > ul > li > a:hover,
+    body.mobile-nav-active .navmenu > ul > li > a.active {
+        border-radius: 10px !important;
+        background: #F3F8ED !important;
+        color: #5F8B2C !important;
+    }
+
+    /* Langues */
+    body.mobile-nav-active .language-switch {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 16px 8px !important;
+    }
+
+    body.mobile-nav-active .language-switch a {
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+
+        width: auto !important;
+        padding: 8px 14px !important;
+
+        border: 1px solid #76A336 !important;
+        border-radius: 30px !important;
+
+        color: #5F8B2C !important;
+    }
+
+    body.mobile-nav-active .language-switch a.active-lang {
+        background: #76A336 !important;
+        color: #ffffff !important;
+    }
+
+    /* Bouton Prendre rendez-vous */
+    body.mobile-nav-active .nav-cta {
+        display: block !important;
+        width: 100% !important;
+
+        margin: 12px 0 0 !important;
+        padding: 13px 18px !important;
+
+        border: none !important;
+        border-radius: 30px !important;
+        background: #76A336 !important;
+        color: #ffffff !important;
+
+        text-align: center !important;
+    }
+
+    /* Croix de fermeture */
+    body.mobile-nav-active .mobile-nav-toggle {
+        position: fixed !important;
+        z-index: 10003 !important;
+        top: 24px !important;
+        right: 24px !important;
+
+        color: #ffffff !important;
+        font-size: 38px !important;
+    }
+
+    /* Le logo ne doit pas passer devant la carte */
+    body.mobile-nav-active .logo {
+        position: fixed !important;
+        z-index: 9999 !important;
+        top: 12px !important;
+        left: 18px !important;
+        opacity: 0.7;
+    }
+}
+
+/* ======================================================
+   RESPONSIVE GÉNÉRAL
+====================================================== */
+
+@media (max-width: 991px) {
+    .section {
+        padding: 65px 0;
+    }
+
+    .section-title {
+        margin-bottom: 35px;
+    }
+
+    .section-title h2 {
+        font-size: 32px;
+        line-height: 1.25;
+    }
+
+    .section-title p {
+        font-size: 15px;
+    }
+
+    .filadeo-hero {
+        min-height: auto;
+        padding: 105px 0 70px;
+    }
+
+    .filadeo-hero .row {
+        min-height: auto !important;
+    }
+
+    .filadeo-hero h1 {
+        font-size: 42px;
+        line-height: 1.18;
+    }
+
+    .filadeo-hero p {
+        font-size: 17px;
+        line-height: 1.65;
+    }
+
+    .filadeo-hero-tags {
+        gap: 8px;
+    }
+
+    .filadeo-hero-buttons {
+        flex-direction: column;
+    }
+
+    .filadeo-hero-buttons .btn {
+        width: 100%;
+    }
+
+    .about-filadeo h2 {
+        font-size: 32px;
+    }
+
+    .about-card,
+    .why-card,
+    .expertise-card,
+    .testimonial-card,
+    .home-card,
+    .offer-card,
+    .contact-card,
+    .service-box {
+        padding: 24px;
+    }
+
+    .service-box,
+    .contact-card {
+        margin-top: 20px;
+    }
+
+    .scroll-content {
+        max-height: 220px;
+    }
+}
+
+@media (max-width: 767px) {
+    .footer,
+    .footer .footer-about,
+    .footer .footer-links,
+    .footer .footer-contact {
+        text-align: center !important;
+    }
+
+    .footer .social-links {
+        justify-content: center;
+    }
+
+    .footer ul {
+        padding-left: 0;
+        list-style: none;
+    }
+
+    .team .member {
+        width: 100%;
+    }
+
+    .team .member img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    form.card {
+        padding: 20px !important;
+    }
+
+    .contact-info div {
+        align-items: flex-start;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media (max-width: 575px) {
+    .container {
+        padding-right: 18px;
+        padding-left: 18px;
+    }
+
+    .filadeo-hero {
+        padding-top: 96px;
+        padding-bottom: 50px;
+    }
+
+    .filadeo-hero h1 {
+        font-size: 34px;
+    }
+
+    .filadeo-hero p {
+        font-size: 16px;
+    }
+
+    .filadeo-flags {
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .filadeo-flags img {
+        width: 48px;
+        height: 34px;
+    }
+
+    .filadeo-hero-tags {
+        flex-direction: column;
+    }
+
+    .filadeo-hero-tags span {
+        width: 100%;
+        padding: 10px 12px;
+        text-align: center;
+    }
+
+    .filadeo-hero-buttons {
+        gap: 10px;
+    }
+
+    .filadeo-hero-buttons .btn {
+        margin: 0;
+        padding: 14px 18px;
+        font-size: 16px;
+    }
+
+    .about-item {
+        flex-direction: column;
+        padding: 18px;
+    }
+
+    .why-card,
+    .expertise-card,
+    .testimonial-card,
+    .home-card,
+    .offer-card {
+        border-radius: 16px;
+    }
+
+    .expertise-card h3 {
+        font-size: 21px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+/* Réduction des animations pour les utilisateurs concernés */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+/* ======================================================
+   PAGE PAIEMENT PAYPAL
+====================================================== */
+
+.payment-page {
+    min-height: 80vh;
+    padding-top: 160px;
+    background: #f8fafc;
+}
+
+.payment-card {
+    padding: 45px;
+    border-radius: 28px;
+    background: #ffffff;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, .08);
+    text-align: center;
+}
+
+.payment-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: #eaf2ff;
+}
+
+.payment-icon i {
+    color: #003087;
+    font-size: 45px;
+}
+
+.payment-card h1 {
+    margin: 12px 0 18px;
+    font-size: 38px;
+}
+
+.payment-intro {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: #6c757d;
+    font-size: 17px;
+}
+
+.payment-information {
+    margin-bottom: 28px;
+    text-align: left;
+}
+
+.payment-information-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 16px;
+    padding: 20px;
+    border-radius: 18px;
+    background: #f8fafc;
+}
+
+.payment-information-item > i {
+    color: #76a336;
+    font-size: 28px;
+}
+
+.payment-information-item h5 {
+    margin-bottom: 5px;
+}
+
+.payment-information-item p {
+    margin-bottom: 0;
+    color: #6c757d;
+}
+
+.payment-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 28px;
+    padding: 18px;
+    border: 1px solid #ffe69c;
+    border-radius: 16px;
+    background: #fff8db;
+    color: #664d03;
+    text-align: left;
+}
+
+.paypal-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 270px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 40px;
+    background: #ffc439;
+    color: #003087;
+    font-weight: 700;
+}
+
+.paypal-button:hover {
+    background: #f2ba36;
+    color: #003087;
+}
+
+.payment-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+@media (max-width: 767px) {
+    .payment-page {
+        padding-top: 105px;
+    }
+
+    .payment-card {
+        padding: 28px 20px;
+    }
+
+    .payment-card h1 {
+        font-size: 30px;
+    }
+
+    .payment-information-item {
+        flex-direction: column;
+    }
+
+    .paypal-button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .payment-actions {
+        flex-direction: column;
+    }
+
+    .payment-actions .btn {
+        width: 100%;
+    }
+}
