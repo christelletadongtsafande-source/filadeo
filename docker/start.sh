@@ -13,16 +13,14 @@ mkdir -p \
 
 chmod -R 775 storage bootstrap/cache
 
-# Exécuter les migrations en premier
+# Exécuter les migrations
 php artisan migrate --force
 
-# Créer le lien de stockage
+# Créer le lien storage
 php artisan storage:link || true
 
-# Mettre les caches Laravel
+# Mettre uniquement la configuration en cache
 php artisan config:cache
-php artisan route:cache
-php artisan view:cache
 
 echo "Application prête sur le port ${PORT:-10000}"
 
