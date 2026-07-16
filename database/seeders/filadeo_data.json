@@ -1,0 +1,593 @@
+{
+    "pays": [
+        {
+            "id": 1,
+            "name": "FRANCE",
+            "iso_code": "FR",
+            "nom_devise": "Euros",
+            "symbole_devise": "€",
+            "code_devise": "EUR",
+            "created_at": "2026-06-17T09:08:59.000000Z",
+            "updated_at": "2026-06-17T09:08:59.000000Z"
+        },
+        {
+            "id": 2,
+            "name": "Côte d'Ivoire",
+            "iso_code": "CI",
+            "nom_devise": "Franc CFA",
+            "symbole_devise": "FCFA",
+            "code_devise": "XOF",
+            "created_at": "2026-06-17T09:15:30.000000Z",
+            "updated_at": "2026-06-17T09:15:30.000000Z"
+        }
+    ],
+    "sections": [
+        {
+            "id": 1,
+            "name": "Droit & Justice",
+            "slug": "droit-justice",
+            "description": "Services professionnels Filadeo",
+            "created_at": "2026-06-09T05:44:44.000000Z",
+            "updated_at": "2026-06-09T05:44:44.000000Z"
+        },
+        {
+            "id": 2,
+            "name": "Formation & Soutien Académique",
+            "slug": "formation-soutien-academique",
+            "description": "Services professionnels Filadeo",
+            "created_at": "2026-06-09T05:45:14.000000Z",
+            "updated_at": "2026-06-09T05:45:14.000000Z"
+        },
+        {
+            "id": 3,
+            "name": "Communication & Marketing Digital",
+            "slug": "communication-marketing-digital",
+            "description": "Services professionnels Filadeo",
+            "created_at": "2026-06-09T05:45:37.000000Z",
+            "updated_at": "2026-06-09T05:45:37.000000Z"
+        },
+        {
+            "id": 4,
+            "name": "Entrepreneuriat & Innovation",
+            "slug": "entrepreneuriat-innovation",
+            "description": "Services professionnels Filadeo",
+            "created_at": "2026-06-09T05:45:57.000000Z",
+            "updated_at": "2026-06-09T05:45:57.000000Z"
+        },
+        {
+            "id": 5,
+            "name": "Financement & Structuration de Projet",
+            "slug": "financement-structuration-de-projet",
+            "description": "Services professionnels Filadeo",
+            "created_at": "2026-06-09T05:46:15.000000Z",
+            "updated_at": "2026-06-09T05:46:15.000000Z"
+        },
+        {
+            "id": 6,
+            "name": "Photographie",
+            "slug": "photographie",
+            "description": "Services professionnels Filadeo",
+            "created_at": "2026-06-09T05:46:33.000000Z",
+            "updated_at": "2026-06-09T05:46:33.000000Z"
+        },
+        {
+            "id": 7,
+            "name": "IT & Conception Digitale",
+            "slug": "it-conception-digitale",
+            "description": "Services professionnels Filadeo",
+            "created_at": "2026-06-09T05:47:05.000000Z",
+            "updated_at": "2026-06-09T05:47:05.000000Z"
+        }
+    ],
+    "poles": [
+        {
+            "id": 1,
+            "name": "Accompagnement Juridique",
+            "slug": "accompagnement-juridique",
+            "description": "Accompagnement et conseil juridique.",
+            "id_section": 1,
+            "created_at": "2026-06-09T06:06:53.000000Z",
+            "updated_at": "2026-06-09T06:06:53.000000Z"
+        },
+        {
+            "id": 2,
+            "name": "Appui Institutionnel et Rédaction Législative",
+            "slug": "appui-institutionnel-et-redaction-legislative",
+            "description": "Assistance institutionnelle et rédaction de textes.",
+            "id_section": 1,
+            "created_at": "2026-06-09T06:07:49.000000Z",
+            "updated_at": "2026-06-09T06:07:49.000000Z"
+        },
+        {
+            "id": 3,
+            "name": "Formations Juridiques",
+            "slug": "formations-juridiques",
+            "description": "Formations et perfectionnement juridique.",
+            "id_section": 2,
+            "created_at": "2026-06-09T06:08:40.000000Z",
+            "updated_at": "2026-06-09T06:08:40.000000Z"
+        },
+        {
+            "id": 4,
+            "name": "Masterclass et Ateliers",
+            "slug": "masterclass-et-ateliers",
+            "description": "Ateliers et formations spécialisées.",
+            "id_section": 2,
+            "created_at": "2026-06-09T06:09:21.000000Z",
+            "updated_at": "2026-06-09T06:09:21.000000Z"
+        },
+        {
+            "id": 5,
+            "name": "Soutien Académique",
+            "slug": "soutien-academique",
+            "description": "Accompagnement des étudiants.",
+            "id_section": 2,
+            "created_at": "2026-06-09T06:10:05.000000Z",
+            "updated_at": "2026-06-09T06:10:05.000000Z"
+        },
+        {
+            "id": 6,
+            "name": "Community Management",
+            "slug": "community-management",
+            "description": "Gestion des réseaux sociaux.",
+            "id_section": 3,
+            "created_at": "2026-06-09T06:10:48.000000Z",
+            "updated_at": "2026-06-09T06:10:48.000000Z"
+        },
+        {
+            "id": 7,
+            "name": "Stratégie Digitale",
+            "slug": "strategie-digitale",
+            "description": "Développement de la présence numérique.",
+            "id_section": 3,
+            "created_at": "2026-06-09T06:11:42.000000Z",
+            "updated_at": "2026-06-09T06:11:42.000000Z"
+        },
+        {
+            "id": 8,
+            "name": "Stratégie de Marque",
+            "slug": "strategie-de-marque",
+            "description": "Valorisation de l'image de marque.",
+            "id_section": 3,
+            "created_at": "2026-06-09T06:12:48.000000Z",
+            "updated_at": "2026-06-09T06:12:48.000000Z"
+        },
+        {
+            "id": 9,
+            "name": "Création d'Entreprise",
+            "slug": "creation-dentreprise",
+            "description": "Accompagnement à la création d'entreprise.",
+            "id_section": 4,
+            "created_at": "2026-06-09T06:13:36.000000Z",
+            "updated_at": "2026-06-09T06:13:36.000000Z"
+        },
+        {
+            "id": 10,
+            "name": "Développement de Projet",
+            "slug": "developpement-de-projet",
+            "description": "Structuration et développement de projet.",
+            "id_section": 4,
+            "created_at": "2026-06-09T06:14:19.000000Z",
+            "updated_at": "2026-06-09T06:14:19.000000Z"
+        },
+        {
+            "id": 11,
+            "name": "Innovation et Croissance",
+            "slug": "innovation-et-croissance",
+            "description": "Accompagnement stratégique.",
+            "id_section": 4,
+            "created_at": "2026-06-09T06:14:57.000000Z",
+            "updated_at": "2026-06-09T06:14:57.000000Z"
+        },
+        {
+            "id": 12,
+            "name": "Recherche de Financement",
+            "slug": "recherche-de-financement",
+            "description": "Recherche de financements et investisseurs.",
+            "id_section": 5,
+            "created_at": "2026-06-09T06:15:40.000000Z",
+            "updated_at": "2026-06-09T06:15:40.000000Z"
+        },
+        {
+            "id": 13,
+            "name": "Structuration Financière",
+            "slug": "structuration-financiere",
+            "description": "Construction financière des projets.",
+            "id_section": 5,
+            "created_at": "2026-06-09T06:16:19.000000Z",
+            "updated_at": "2026-06-09T06:16:19.000000Z"
+        },
+        {
+            "id": 14,
+            "name": "Photographie Événementielle",
+            "slug": "photographie-evenementielle",
+            "description": "Couverture photo des événements.",
+            "id_section": 6,
+            "created_at": "2026-06-09T06:17:12.000000Z",
+            "updated_at": "2026-06-09T06:17:12.000000Z"
+        },
+        {
+            "id": 15,
+            "name": "Shooting Professionnel",
+            "slug": "shooting-professionnel",
+            "description": "Portraits et photos professionnelles.",
+            "id_section": 6,
+            "created_at": "2026-06-09T06:17:45.000000Z",
+            "updated_at": "2026-06-09T06:17:45.000000Z"
+        },
+        {
+            "id": 16,
+            "name": "Développement Web",
+            "slug": "developpement-web",
+            "description": "Création de sites et applications web.",
+            "id_section": 7,
+            "created_at": "2026-06-09T06:18:27.000000Z",
+            "updated_at": "2026-06-09T06:18:27.000000Z"
+        },
+        {
+            "id": 17,
+            "name": "Développement Mobile",
+            "slug": "developpement-mobile",
+            "description": "Création d'applications mobiles.",
+            "id_section": 7,
+            "created_at": "2026-06-09T06:19:05.000000Z",
+            "updated_at": "2026-06-09T06:19:05.000000Z"
+        },
+        {
+            "id": 18,
+            "name": "Design UI UX",
+            "slug": "design-ui-ux",
+            "description": "Conception d'interfaces utilisateur.",
+            "id_section": 7,
+            "created_at": "2026-06-09T06:19:47.000000Z",
+            "updated_at": "2026-06-09T06:19:47.000000Z"
+        }
+    ],
+    "offres": [
+        {
+            "id": 1,
+            "name": "Conseil Juridique Personnalisé",
+            "slug": "conseil-juridique-personnalise",
+            "objectif": "<p>Accompagner les particuliers et les entreprises dans leurs démarches juridiques.<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Particuliers et entreprises.<\/p>",
+            "views": 8,
+            "published": 0,
+            "id_pole": 1,
+            "created_at": "2026-06-09T11:33:00.000000Z",
+            "updated_at": "2026-07-04T06:19:11.000000Z"
+        },
+        {
+            "id": 2,
+            "name": "Assistance Contractuelle",
+            "slug": "assistance-contractuelle",
+            "objectif": "<p>Sensibilisation à la protection des données personnelles.<br>&nbsp;<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Entreprises&nbsp;<\/p><p>&nbsp;<\/p>",
+            "views": 1,
+            "published": 0,
+            "id_pole": 1,
+            "created_at": "2026-06-09T11:34:37.000000Z",
+            "updated_at": "2026-06-29T13:24:58.000000Z"
+        },
+        {
+            "id": 3,
+            "name": "Coaching Mémoire et Thèse",
+            "slug": "coaching-memoire-et-these",
+            "objectif": "<p>Accompagnement méthodologique pour les étudiants.<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Étudiants.<\/p>",
+            "views": 0,
+            "published": 0,
+            "id_pole": 5,
+            "created_at": "2026-06-09T11:36:51.000000Z",
+            "updated_at": "2026-06-09T11:48:26.000000Z"
+        },
+        {
+            "id": 4,
+            "name": "Gestion des Réseaux Sociaux",
+            "slug": "gestion-des-reseaux-sociaux",
+            "objectif": "<p>Animation et gestion de la présence numérique.<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Entreprises et entrepreneurs.<\/p>",
+            "views": 0,
+            "published": 0,
+            "id_pole": 6,
+            "created_at": "2026-06-09T11:38:10.000000Z",
+            "updated_at": "2026-06-09T11:38:10.000000Z"
+        },
+        {
+            "id": 5,
+            "name": "Audit Digital",
+            "slug": "audit-digital",
+            "objectif": "<p>Analyse de la visibilité et des performances numériques.<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Entreprises&nbsp;<\/p>",
+            "views": 0,
+            "published": 0,
+            "id_pole": 7,
+            "created_at": "2026-06-09T11:39:20.000000Z",
+            "updated_at": "2026-06-09T11:39:20.000000Z"
+        },
+        {
+            "id": 6,
+            "name": "Création d’Entreprise Basic",
+            "slug": "creation-dentreprise-basic",
+            "objectif": "<p>Accompagnement complet à la création d’entreprise.<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Porteurs de projets<\/p>",
+            "views": 0,
+            "published": 0,
+            "id_pole": 9,
+            "created_at": "2026-06-09T11:40:24.000000Z",
+            "updated_at": "2026-06-09T11:40:24.000000Z"
+        },
+        {
+            "id": 7,
+            "name": "Recherche d’Investisseurs",
+            "slug": "recherche-dinvestisseurs",
+            "objectif": "<p>Identification des financements adaptés aux projets.<br>&nbsp;<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Entrepreneurs<\/p>",
+            "views": 0,
+            "published": 0,
+            "id_pole": 12,
+            "created_at": "2026-06-09T11:41:39.000000Z",
+            "updated_at": "2026-06-09T11:41:39.000000Z"
+        },
+        {
+            "id": 8,
+            "name": "Création de Site Vitrine",
+            "slug": "creation-de-site-vitrine",
+            "objectif": "<p>Conception de sites web professionnels.<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Entreprises et indépendants.<\/p>",
+            "views": 1,
+            "published": 0,
+            "id_pole": 16,
+            "created_at": "2026-06-09T11:43:08.000000Z",
+            "updated_at": "2026-07-11T07:03:26.000000Z"
+        },
+        {
+            "id": 10,
+            "name": "Formation RGPD",
+            "slug": "formation-rgpd",
+            "objectif": "<p>Sensibilisation à la protection des données personnelles.<\/p>",
+            "services_inclus": null,
+            "cible": "<p>Entreprises et associations.<\/p>",
+            "views": 1,
+            "published": 0,
+            "id_pole": 3,
+            "created_at": "2026-06-09T11:48:03.000000Z",
+            "updated_at": "2026-07-04T06:18:58.000000Z"
+        },
+        {
+            "id": 11,
+            "name": "Accompagnement Juridique",
+            "slug": "accompagnement-juridique",
+            "objectif": "<p>Accompagner les entreprises, entrepreneurs et organisations dans leur mise en conformité juridique, la rédaction de leurs documents contractuels et la sécurisation de leurs activités numériques.<\/p>",
+            "services_inclus": "<p>• Diagnostic juridique<\/p><p>• Rédaction et validation des CGV<\/p><p>• Rédaction des contrats<\/p><p>• Audit de conformité<\/p><p>• Mise en conformité RGPD<\/p><p>• Audit des mentions légales<\/p><p>• Audit des politiques de confidentialité<\/p><p>• Orientation vers des avocats partenaires si nécessaire<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Structures e-commerce<\/p><p>Organisations publiques<\/p>",
+            "views": 4,
+            "published": 1,
+            "id_pole": 9,
+            "created_at": "2026-06-17T16:19:47.000000Z",
+            "updated_at": "2026-07-04T06:19:27.000000Z"
+        },
+        {
+            "id": 12,
+            "name": "Appui Institutionnel & Rédaction Législative",
+            "slug": "appui-institutionnel-redaction-legislative",
+            "objectif": "<p>Accompagner les institutions publiques, organisations internationales et structures privées dans la rédaction de textes juridiques, l'élaboration de politiques publiques et les missions d'expertise réglementaire.<\/p>",
+            "services_inclus": "<p>• Rédaction de textes de loi<\/p><p>• Rédaction de réglementations<\/p><p>• Appui stratégique en politiques publiques<\/p><p>• Expertise en droit de l'alimentation<\/p><p>• Expertise en sécurité sanitaire<\/p><p>• Accompagnement des missions internationales (FAO, OMS, etc.)<\/p><p>• Analyse réglementaire et institutionnelle<\/p>",
+            "cible": "<p>Institutions publiques<\/p><p>Organisations internationales<\/p><p>Collectivités territoriales<\/p><p>Associations<\/p><p>ONG<\/p><p>Administrations<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 10,
+            "created_at": "2026-06-17T16:22:59.000000Z",
+            "updated_at": "2026-06-17T16:22:59.000000Z"
+        },
+        {
+            "id": 13,
+            "name": "Formations Juridiques",
+            "slug": "formations-juridiques",
+            "objectif": "<p>Former les professionnels, entrepreneurs et organisations aux enjeux juridiques actuels afin de renforcer leurs compétences et de sécuriser leurs activités.<\/p>",
+            "services_inclus": "<p>• Formation Intelligence Artificielle<\/p><p>• Formation e-commerce<\/p><p>• Formation gestion des litiges clients<\/p><p>• Formation protection du consommateur<\/p><p>• Sessions en présentiel<\/p><p>• Sessions en ligne<\/p><p>• Formations intra-entreprise<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Entreprises<\/p><p>Institutions<\/p>",
+            "views": 1,
+            "published": 1,
+            "id_pole": 10,
+            "created_at": "2026-06-17T16:24:59.000000Z",
+            "updated_at": "2026-06-17T16:51:28.000000Z"
+        },
+        {
+            "id": 14,
+            "name": "Masterclass & Ateliers",
+            "slug": "masterclass-ateliers",
+            "objectif": "<p>Proposer des sessions pratiques, interactives et accessibles afin de développer les compétences professionnelles et favoriser le partage d'expériences.<\/p>",
+            "services_inclus": "<p>• Sessions pratiques et interactives<\/p><p>• 10 participants maximum<\/p><p>• Sessions en ligne<\/p><p>• Sessions en présentiel<\/p><p>• Attestation de participation délivrée<\/p>",
+            "cible": "<p>Étudiants<\/p><p>Entrepreneurs<\/p><p>Professionnels<\/p><p>Chercheurs<\/p><p>Associations<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 10,
+            "created_at": "2026-06-17T16:27:52.000000Z",
+            "updated_at": "2026-06-17T16:27:52.000000Z"
+        },
+        {
+            "id": 15,
+            "name": "Soutien Académique",
+            "slug": "soutien-academique",
+            "objectif": "<p>Accompagner les étudiants, chercheurs et professionnels dans la réalisation de leurs travaux académiques et le développement de leurs compétences méthodologiques.<\/p>",
+            "services_inclus": "<p>• Coaching mémoire et thèse<\/p><p>• Aide à la méthodologie de recherche<\/p><p>• Relecture et correction<\/p><p>• Accompagnement à la rédaction<\/p><p>• Préparation des soutenances<\/p><p>• Suivi personnalisé<\/p>",
+            "cible": "<p>Étudiants<\/p><p>Doctorants<\/p><p>Chercheurs<\/p><p>Professionnels en reprise d'études<\/p>",
+            "views": 20,
+            "published": 1,
+            "id_pole": 10,
+            "created_at": "2026-06-17T16:29:44.000000Z",
+            "updated_at": "2026-07-10T06:32:37.000000Z"
+        },
+        {
+            "id": 16,
+            "name": "Community Management",
+            "slug": "community-management",
+            "objectif": "<p>Développer la visibilité, la notoriété et l'engagement des entreprises et des marques sur les réseaux sociaux grâce à une stratégie de communication adaptée.<\/p>",
+            "services_inclus": "<p>• Création de contenu<\/p><p>• Planification des publications<\/p><p>• Gestion des réseaux sociaux<\/p><p>• Animation des communautés<\/p><p>• Modération des commentaires<\/p><p>• Analyse des performances<\/p><p>• Reporting mensuel<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Marques<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 11,
+            "created_at": "2026-06-17T16:32:01.000000Z",
+            "updated_at": "2026-06-17T16:32:01.000000Z"
+        },
+        {
+            "id": 17,
+            "name": "Stratégie Digitale Globale",
+            "slug": "strategie-digitale-globale",
+            "objectif": "<p>Définir et mettre en œuvre une stratégie digitale cohérente afin d'améliorer la visibilité, la croissance et la performance des entreprises sur les supports numériques.<\/p>",
+            "services_inclus": "<p>• Audit digital<\/p><p>• Analyse de la présence en ligne<\/p><p>• Définition des objectifs<\/p><p>• Élaboration d'une stratégie de communication<\/p><p>• Plan d'action digital<\/p><p>• Accompagnement personnalisé<\/p><p>• Suivi des performances<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Entreprises<\/p><p>Marques<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 11,
+            "created_at": "2026-06-17T16:34:10.000000Z",
+            "updated_at": "2026-06-17T16:34:10.000000Z"
+        },
+        {
+            "id": 18,
+            "name": "Stratégie de Marque (Premium)",
+            "slug": "strategie-de-marque-premium",
+            "objectif": "<p>Construire une identité de marque forte et cohérente afin de renforcer la visibilité, la crédibilité et le positionnement de l'entreprise auprès de ses clients.<\/p>",
+            "services_inclus": "<p>• Audit de marque<\/p><p>• Définition du positionnement<\/p><p>• Définition des valeurs de l'entreprise<\/p><p>• Élaboration de la stratégie de communication<\/p><p>• Construction de l'identité visuelle<\/p><p>• Plan de développement de la marque<\/p><p>• Accompagnement personnalisé<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Marques<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 11,
+            "created_at": "2026-06-17T16:36:33.000000Z",
+            "updated_at": "2026-06-17T16:36:33.000000Z"
+        },
+        {
+            "id": 19,
+            "name": "Conseil & Stratégie de Financement",
+            "slug": "conseil-strategie-de-financement",
+            "objectif": "<p>Accompagner les entrepreneurs, associations et entreprises dans l'identification des financements adaptés à leurs projets et dans la définition d'une stratégie financière efficace.<\/p>",
+            "services_inclus": "<p>• Diagnostic des besoins financiers<\/p><p>• Identification des aides et subventions<\/p><p>• Recherche d'investisseurs<\/p><p>• Élaboration d'une stratégie de financement<\/p><p>• Préparation des dossiers de financement<\/p><p>• Accompagnement personnalisé<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>Startups<\/p><p>PME<\/p><p>Associations<\/p><p>Porteurs de projets<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 12,
+            "created_at": "2026-06-17T16:39:10.000000Z",
+            "updated_at": "2026-06-17T16:39:10.000000Z"
+        },
+        {
+            "id": 20,
+            "name": "Accompagnement Business Plan & Documentation",
+            "slug": "accompagnement-business-plan-documentation",
+            "objectif": "<p>Accompagner les porteurs de projets et les entrepreneurs dans la structuration de leurs idées, la rédaction de leurs documents stratégiques et la préparation des dossiers nécessaires à la recherche de financement.<\/p>",
+            "services_inclus": "<p>• Élaboration du business plan<\/p><p>• Étude de marché<\/p><p>• Prévisions financières<\/p><p>• Construction du modèle économique<\/p><p>• Préparation des dossiers de présentation<\/p><p>• Préparation des dossiers de financement<\/p><p>• Accompagnement personnalisé<\/p>",
+            "cible": "<p>Porteurs de projets<\/p><p>Entrepreneurs<\/p><p>Startups<\/p><p>PME<\/p><p>Associations<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 13,
+            "created_at": "2026-06-18T01:18:40.000000Z",
+            "updated_at": "2026-06-18T01:18:40.000000Z"
+        },
+        {
+            "id": 21,
+            "name": "Création de Site Web",
+            "slug": "creation-de-site-web",
+            "objectif": "<p>Concevoir des sites internet professionnels, modernes et performants afin d'améliorer la visibilité des entreprises et développer leur présence en ligne.<\/p>",
+            "services_inclus": "<p>• Site vitrine<\/p><p>• Site e-commerce<\/p><p>• Design responsive<\/p><p>• Optimisation SEO<\/p><p>• Intégration des formulaires<\/p><p>• Hébergement et mise en ligne<\/p><p>• Maintenance de base<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Entreprises<\/p>",
+            "views": 2,
+            "published": 1,
+            "id_pole": 16,
+            "created_at": "2026-06-18T01:21:29.000000Z",
+            "updated_at": "2026-06-24T02:58:41.000000Z"
+        },
+        {
+            "id": 22,
+            "name": "Développement Application Mobile",
+            "slug": "developpement-application-mobile",
+            "objectif": "<p>Concevoir des applications mobiles performantes, intuitives et adaptées aux besoins des entreprises afin d'améliorer leurs services et leur proximité avec leurs utilisateurs.<\/p>",
+            "services_inclus": "<p>• Conception d'applications Android<\/p><p>• Conception d'applications iOS<\/p><p>• Interface utilisateur intuitive<\/p><p>• Développement sur mesure<\/p><p>• Tests et optimisation<\/p><p>• Mise en production<\/p><p>• Maintenance corrective<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 16,
+            "created_at": "2026-06-18T01:28:14.000000Z",
+            "updated_at": "2026-06-18T01:28:14.000000Z"
+        },
+        {
+            "id": 23,
+            "name": "Design UI\/UX",
+            "slug": "design-uiux",
+            "objectif": "<p>Concevoir des interfaces modernes, intuitives et ergonomiques afin d'améliorer l'expérience utilisateur et l'efficacité des produits digitaux.<\/p>",
+            "services_inclus": "<p>• Recherche utilisateur<\/p><p>• Création de maquettes<\/p><p>• Wireframes<\/p><p>• Prototypes interactifs<\/p><p>• Design d'interfaces<\/p><p>• Optimisation de l'expérience utilisateur<\/p><p>• Accompagnement des projets digitaux<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>PME<\/p><p>Startups<\/p><p>Associations<\/p><p>Entreprises<\/p>",
+            "views": 0,
+            "published": 1,
+            "id_pole": 18,
+            "created_at": "2026-06-18T01:30:57.000000Z",
+            "updated_at": "2026-06-18T01:30:57.000000Z"
+        },
+        {
+            "id": 24,
+            "name": "Photographie Professionnelle",
+            "slug": "photographie-professionnelle",
+            "objectif": "<p>Valoriser l'image des professionnels, des entreprises et des événements grâce à des prestations photographiques de qualité adaptées aux besoins de communication.<\/p>",
+            "services_inclus": "<p>• Portraits professionnels<\/p><p>• Shooting corporate<\/p><p>• Photographie événementielle<\/p><p>• Retouches photo<\/p><p>• Livraison des fichiers numériques<\/p><p>• Conseils en image<\/p><p>• Accompagnement personnalisé<\/p>",
+            "cible": "<p>Entrepreneurs<\/p><p>Professionnels<\/p><p>Entreprises<\/p><p>Associations<\/p><p>Organisateurs d'événements<\/p>",
+            "views": 1,
+            "published": 1,
+            "id_pole": 14,
+            "created_at": "2026-06-18T01:34:24.000000Z",
+            "updated_at": "2026-07-14T05:28:20.000000Z"
+        }
+    ],
+    "tarifications": [
+        {
+            "id": 1,
+            "libelle": "<p>Diagnostic initial (30 min)<\/p>",
+            "sequence": 1,
+            "montant": "<p>50<\/p>",
+            "type": "PARTICULIER",
+            "id_offre": 11,
+            "id_pays": 1,
+            "created_at": "2026-06-19T04:56:25.000000Z",
+            "updated_at": "2026-06-19T06:28:43.000000Z"
+        },
+        {
+            "id": 2,
+            "libelle": "<p>Formation juridique (1 journée)<\/p>",
+            "sequence": 2,
+            "montant": "<p>350<\/p>",
+            "type": "PARTICULIER",
+            "id_offre": 13,
+            "id_pays": 1,
+            "created_at": "2026-06-19T04:57:28.000000Z",
+            "updated_at": "2026-06-19T06:28:55.000000Z"
+        },
+        {
+            "id": 3,
+            "libelle": "<p>Masterclass (par participant)<\/p>",
+            "sequence": 3,
+            "montant": "<p>30<\/p>",
+            "type": "PARTICULIER",
+            "id_offre": 14,
+            "id_pays": 1,
+            "created_at": "2026-06-19T04:58:54.000000Z",
+            "updated_at": "2026-06-19T06:29:08.000000Z"
+        },
+        {
+            "id": 4,
+            "libelle": "<p>Accompagnement académique (1 heure)<\/p>",
+            "sequence": 4,
+            "montant": "<p>15<\/p>",
+            "type": "PARTICULIER",
+            "id_offre": 15,
+            "id_pays": 1,
+            "created_at": "2026-06-19T05:00:59.000000Z",
+            "updated_at": "2026-06-19T06:29:21.000000Z"
+        }
+    ]
+}
