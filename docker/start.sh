@@ -15,6 +15,7 @@ chmod -R 775 storage bootstrap/cache
 
 # Exécuter les migrations
 php artisan migrate --force
+php artisan db:seed --class=FiladeoDataSeeder --force
 
 # Créer le lien storage
 php artisan storage:link || true
