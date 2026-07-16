@@ -56,7 +56,7 @@ Route::get('/politique-confidentialite', function () {return view('frontend.poli
 Route::get('/cgv', function () {return view('frontend.cgv');})->name('cgv');
 
 Route::resource('/blog', FrontBlogController::class);
-Route::get('/blog/{slug}', [FrontBlogController::class, 'show'])->name('blog.show');
+
 Route::post('/blog/{slug}/comment', [FrontCommentController::class, 'store'])->middleware('auth')->name('comment.store');
 Route::middleware(['auth'])->group(function () {
     Route::get('/admin', function () {return view('admin.dashboard');});
